@@ -2,7 +2,7 @@
     "metadata": {
         "name": "Sáng Tác Việt Pro",
         "author": "Klein",
-        "version": 52,
+        "version": 54,
         "source": "https://103.82.20.93",
         "regexp": "(?:[\\w-]+\\.)*(?:sangtacviet\\.(?:app|pro|vip|com)|14\\.225\\.254\\.182|103\\.82\\.20\\.93|dns1\\.stv-appdomain-\\d+\\.org)/truyen/[^/]+/\\d+/\\d+(?:/\\d+)?/?(?:[?#].*)?$",
         "description": "Sáng Tác Việt — Free 30c/day, VIP liên hệ Admin",
@@ -28,7 +28,7 @@
     },
     "config": {
         "thread_num": 1,
-        "delay": 20000,
+        "delay": 10000,
         "stv_transmode": {
             "title": "Che do chuong (chinese/name)",
             "mode": "input",
@@ -41,11 +41,15 @@
             "format": "text",
             "default": ""
         },
-        "proxy_url": {
-            "title": "Proxy Server URL",
-            "mode": "input",
+        "stv_free_mode": {
+            "title": "Chế độ FREE (Bật = đọc free 30c/ngày, bỏ qua License Token)",
+            "mode": "select",
             "format": "text",
-            "default": "http://110.172.28.216"
+            "default": "Tắt",
+            "values": [
+                "Tắt",
+                "Bật"
+            ]
         },
         "proxy_token": {
             "title": "License Token (để trống = đọc free, LH: t.me/kingoflion7749)",
